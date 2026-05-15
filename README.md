@@ -1,2 +1,5 @@
-# ford_cars
+# Ford_cars
 Modeling Used Car Prices Using Linear Regression Techniques
+Abstract
+
+This study applies multiple linear regression to analyze the factors influencing used car prices using the Ford dataset. The response variable is price, with predictors including model, year, transmission, mileage, fuel type, tax, fuel efficiency, and engine size. Categorical variables are appropriately treated as factors, while continuous variables are retained in numeric form. A full model is initially fitted and evaluated using R², adjusted R², and ANOVA. Model diagnostics, including residual analysis and multicollinearity checks, are conducted to validate assumptions. Stepwise selection using the AIC is applied to identify an optimal model; however, the full model is retained as it provides the best balance of fit and complexity. The results indicate that most predictors significantly influence price, and the model explains a substantial proportion of variability. This analysis provides framework for understanding key drivers of vehicle pricing.
